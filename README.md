@@ -1,5 +1,9 @@
 # Brew & Bean store assistant: an MCP server for Claude
 
+> **For store owners:** ask Claude "what needs my attention today?" and get an answer from your real orders, stock and tickets, not a guess. Read-only by default; the one write action asks you first.
+>
+> **Tested:** 10 automated tests passing · **Built with:** Python, Model Context Protocol (MCP), Claude Desktop
+
 Ask Claude Desktop (or Claude Code) about your online store in plain English: "Which orders need my attention today?", "What's low in stock?", "How did we do this month?", "Draft a reply to the customer on order 1004". Claude answers from live store data through this MCP server instead of guessing.
 
 Built for the fictional Brew & Bean Coffee Co. demo store (same store as the customer chat agent). 10 automated tests, all passing.
@@ -69,3 +73,18 @@ python -m pytest -q
 `src/brewbean_mcp/store.py` is the only file that touches data. For a client it becomes a Shopify Admin API or WooCommerce REST client with the same method names; `server.py` and the tools stay the same.
 
 Stack: Python 3.11+, official MCP Python SDK 2.x (`MCPServer`), stdio transport.
+
+---
+
+### Part of the Brew & Bean AI toolkit
+
+Four AI agents built around one demo online store. All data is made up; every score comes from a test set in the repo.
+
+| Project | What it does for a store owner |
+| --- | --- |
+| [Store support agent](https://github.com/MdimtiazHossain/brewbean-store-support-agent) | Answers customers 24/7, looks up orders safely, hands hard cases to a person |
+| [Wholesale lead agent](https://github.com/MdimtiazHossain/brewbean-wholesale-lead-agent) | Sorts wholesale inquiries, prices them, drafts replies you approve |
+| [Supplier invoice agent](https://github.com/MdimtiazHossain/brewbean-supplier-invoice-agent) | Reads supplier invoices, catches overcharges and duplicates before you pay |
+| [Store assistant for Claude (MCP)](https://github.com/MdimtiazHossain/brewbean-store-mcp) | Ask Claude about orders, stock and sales in plain English |
+
+Want one of these for your store? Contact Imtiaz H. on Upwork or Fiverr.
