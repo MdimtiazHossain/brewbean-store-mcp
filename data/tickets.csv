@@ -1,0 +1,7 @@
+ticket_id,created,customer_contact,order_no,category,summary,priority,status
+BB-1213-8704,2026-12-13,noah.garcia@example.com,1004,shipping_issue,Tracking stuck since Dec 7; customer asks where the order is,high,open
+BB-1213-8822,2026-12-13,harper.scott@example.com,1019,order_change,Change grind to French press before roasting,normal,open
+BB-1213-8211,2026-12-13,mia.anderson@example.com,1009,refund,Kettle stopped working after 2 weeks; wants refund,high,open
+BB-1213-9561,2026-12-13,amelia.walker@example.com,1015,replacement,Received espresso grind instead of drip; wants correct grind,high,open
+BB-1213-6731,2026-12-13,kim.lee@example.com,,wholesale,Office bulk gift order question,normal,open
+BB-1210-1120,2026-12-10,lucas.thomas@example.com,1010,replacement,French press arrived cracked; replacement sent,high,closed

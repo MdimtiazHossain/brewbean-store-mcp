@@ -1,0 +1,21 @@
+order_no,email,customer_name,order_date,status,items,total_usd,shipping_method,carrier,tracking_no,last_update,internal_note
+1001,emma.wilson@example.com,Emma Wilson,2026-12-01,delivered,House Blend x2 (whole bean),33.95,US Standard,USPS,9400111899223344556601,Delivered 2026-12-05,
+1002,liam.chen@example.com,Liam Chen,2026-12-03,delivered,Electric Burr Grinder 'Mill Pro' x1,149.00,US Standard,USPS,9400111899223344556602,Delivered 2026-12-07,
+1003,olivia.brown@example.com,Olivia Brown,2026-12-05,shipped,"Ethiopia Yirgacheffe x1 (pour-over), Paper Cone Filters x1",32.95,US Standard,USPS,9400111899223344556603,"In transit, expected 2026-12-15",
+1004,noah.garcia@example.com,Noah Garcia,2026-12-06,shipped,Pour-Over Starter Kit x1,99.00,US Standard,USPS,9400111899223344556604,No tracking update since 2026-12-07 (stuck),tracking stuck
+1005,ava.martin@example.com,Ava Martin,2026-12-08,shipped,Espresso Blend 'Night Owl' x3 (espresso),48.00,US Express,UPS,1Z999AA10123456785,Out for delivery 2026-12-13,
+1006,ethan.lee@example.com,Ethan Lee,2026-12-11,unfulfilled,"Brazil Cerrado x2 (cold brew), Cold Brew Pack x1",55.00,US Standard,,,"Paid, waiting for Monday roast",
+1007,sophia.kim@example.com,Sophia Kim,2026-12-12,unfulfilled,"Origin Sampler x1 (whole bean), Gift Card $25 x1",54.00,US Standard,,,"Paid, waiting for Monday roast",
+1008,james.taylor@example.ca,James Taylor,2026-11-28,shipped,Colombia Huila x2 (drip),52.00,Canada,Canada Post,LX123456789US,In Canada customs since 2026-12-04,Canada order
+1009,mia.anderson@example.com,Mia Anderson,2026-11-20,delivered,Gooseneck Kettle 1L x1,79.00,US Standard,USPS,9400111899223344556609,Delivered 2026-11-25,kettle - customer may ask about return window
+1010,lucas.thomas@example.com,Lucas Thomas,2026-12-02,delivered,"French Press 1L x1, Sumatra Mandheling x1 (French press)",51.50,US Standard,USPS,9400111899223344556610,Delivered 2026-12-06,"press arrived cracked - photo received, replacement approved"
+1011,isabella.white@example.com,Isabella White,2026-12-04,cancelled,Kenya Nyeri AA x2,47.95,US Standard,,,"Cancelled 2026-12-04 (out of stock), refunded in full",
+1012,mason.harris@example.com,Mason Harris,2026-11-15,refunded,Hand Burr Grinder 'Mill One' x1,59.00,US Standard,USPS,9400111899223344556612,Returned and refunded 2026-12-01,
+1013,charlotte.clark@example.com,Charlotte Clark,2026-12-09,shipped,Bean Club: 1 bag (subscription shipment),15.30,US Standard,USPS,9400111899223344556613,"In transit, expected 2026-12-14",subscription
+1014,benjamin.lewis@example.com,Benjamin Lewis,2026-12-10,unfulfilled,"Insulated Tumbler 16 oz x2, Canvas Tote Bag x1",71.00,US Express,,,"Paid, packing today",
+1015,amelia.walker@example.com,Amelia Walker,2026-12-07,delivered,Swiss Water Decaf Colombia x2 (drip),42.95,US Standard,USPS,9400111899223344556615,Delivered 2026-12-11,customer reported wrong grind (got espresso)
+1016,henry.hall@example.com,Henry Hall,2026-12-12,unfulfilled,House Blend 5 lb bag x1,62.00,US Standard,,,"Paid, waiting for Monday roast",office customer
+1017,evelyn.young@example.com,Evelyn Young,2026-12-05,delivered,"Coffee Scale with Timer x1, Stoneware Mug 12 oz x1 (charcoal)",47.00,US Standard,USPS,9400111899223344556617,Delivered 2026-12-09,
+1018,daniel.king@example.com,Daniel King,2026-12-11,shipped,Guatemala Antigua x1 (whole bean),23.95,US Standard,USPS,9400111899223344556618,"Label created 2026-12-12, waiting for pickup",
+1019,harper.scott@example.com,Harper Scott,2026-12-13,unfulfilled,Espresso Lover Bundle x1,45.00,US Standard,,,Paid today,
+1020,jack.green@example.com,Jack Green,2026-10-30,delivered,Ethiopia Yirgacheffe x1 (whole bean),25.45,US Standard,USPS,9400111899223344556620,Delivered 2026-11-04,delivered more than 30 days ago

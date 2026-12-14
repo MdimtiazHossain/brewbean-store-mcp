@@ -1,0 +1,31 @@
+sku,name,category,price_usd,stock,origin,roast,tasting_notes,description
+BB-ETH-12,Ethiopia Yirgacheffe,coffee,19.5,42,Ethiopia,light,"jasmine, lemon, bergamot","Washed heirloom coffee from Gedeo zone. Bright and floral, great for pour-over. 12 oz bag."
+BB-COL-12,Colombia Huila,coffee,17.0,65,Colombia,medium,"caramel, red apple, cocoa",Balanced everyday coffee from small farms in Huila. Good for drip and French press. 12 oz bag.
+BB-BRA-12,Brazil Cerrado,coffee,15.5,80,Brazil,medium-dark,"chocolate, peanut, low acidity","Natural process, smooth and nutty. Our best seller for espresso and cold brew. 12 oz bag."
+BB-KEN-12,Kenya Nyeri AA,coffee,21.0,0,Kenya,light,"blackcurrant, grapefruit, juicy",Very bright and fruity. OUT OF STOCK until the next harvest arrives (expected March). 12 oz bag.
+BB-GUA-12,Guatemala Antigua,coffee,18.0,30,Guatemala,medium,"brown sugar, orange, almond",Grown on volcanic soil near Antigua. Sweet and round. 12 oz bag.
+BB-SUM-12,Sumatra Mandheling,coffee,17.5,25,Indonesia,dark,"cedar, dark chocolate, earthy","Wet-hulled, heavy body, very low acidity. 12 oz bag."
+BB-DEC-12,Swiss Water Decaf Colombia,coffee,18.5,20,Colombia,medium,"milk chocolate, cherry","99.9% caffeine free, decaffeinated with the chemical-free Swiss Water Process. 12 oz bag."
+BB-HB-12,House Blend,coffee,14.0,120,"Brazil, Colombia",medium,"toffee, nuts, cocoa","Our everyday blend, good in any brewer. 12 oz bag."
+BB-ESP-12,Espresso Blend 'Night Owl',coffee,16.0,55,"Brazil, Ethiopia",medium-dark,"dark chocolate, cherry, syrupy",Made for espresso and milk drinks. 12 oz bag.
+BB-CB-32,Cold Brew Pack,coffee,24.0,18,"Brazil, Colombia",medium-dark,"chocolate, smooth","Coarse ground coffee in 4 filter bags, each makes 1 liter of cold brew concentrate. 32 oz total."
+BB-HB-5LB,House Blend 5 lb bag,coffee,62.0,10,"Brazil, Colombia",medium,"toffee, nuts, cocoa","5 lb bag of House Blend, whole bean only."
+BB-SAMP,Origin Sampler (4 x 4 oz),coffee,29.0,35,"Ethiopia, Colombia, Guatemala, Sumatra",mixed,variety,Four 4 oz bags to taste around the world. Whole bean or ground.
+BB-GRD-HC,Hand Burr Grinder 'Mill One',equipment,59.0,14,,,,"Stainless steel conical burr hand grinder, 40 grind settings, holds 25 g."
+BB-GRD-EL,Electric Burr Grinder 'Mill Pro',equipment,149.0,6,,,,"Flat burr electric grinder, 60 settings from espresso to cold brew. 1 year warranty."
+BB-KET-GN,Gooseneck Kettle 1L,equipment,79.0,9,,,,Electric gooseneck kettle with temperature control (40-100 C) and hold mode. 1 year warranty.
+BB-V60-02,Ceramic Pour-Over Dripper (size 02),equipment,24.0,22,,,,"Ceramic cone dripper, makes 1-4 cups. Uses size 02 cone filters."
+BB-FLT-100,Paper Cone Filters size 02 (100 pack),equipment,7.5,200,,,,Unbleached paper filters for the size 02 dripper.
+BB-FP-1L,French Press 1L,equipment,34.0,17,,,,Borosilicate glass French press with stainless steel frame. Makes 4 cups.
+BB-AERO,Travel Press,equipment,39.0,0,,,,"Compact plunger brewer for one cup. OUT OF STOCK, back in about 2 weeks."
+BB-SCALE,Coffee Scale with Timer,equipment,29.0,25,,,,"0.1 g precision scale with built-in timer, USB-C rechargeable."
+BB-MUG-12,Stoneware Mug 12 oz,merch,18.0,40,,,,"Handmade stoneware mug, dishwasher safe. Colors: sand, charcoal."
+BB-TUM-16,Insulated Tumbler 16 oz,merch,28.0,33,,,,"Double wall stainless steel tumbler, keeps hot 6 hours. Leak-proof lid."
+BB-TOTE,Canvas Tote Bag,merch,15.0,50,,,,Heavy cotton canvas tote with the Brew & Bean logo.
+BB-CLUB-1,Bean Club: 1 bag every 2 or 4 weeks,subscription,15.3,999,,,,"Subscription: one 12 oz bag of a rotating coffee (10% off), free US shipping. Price shown is per bag from."
+BB-CLUB-2,Bean Club: 2 bags every 2 or 4 weeks,subscription,30.6,999,,,,"Subscription: two 12 oz bags (10% off), free US shipping. Price shown is per delivery from."
+BB-GIFT-25,Gift Card $25,gift card,25.0,999,,,,Digital gift card sent by email. Never expires.
+BB-GIFT-50,Gift Card $50,gift card,50.0,999,,,,Digital gift card sent by email. Never expires.
+BB-BREWKIT,Pour-Over Starter Kit,bundle,99.0,8,,,,"Dripper, 100 filters, hand grinder and a 12 oz bag of Ethiopia Yirgacheffe. Save $11."
+BB-ESPKIT,Espresso Lover Bundle,bundle,45.0,12,,,,Two bags of Night Owl espresso blend and a 12 oz stoneware mug.
+BB-CHAI,Spiced Chai Syrup 250 ml,merch,12.0,0,,,,"Small-batch chai syrup for lattes. Discontinued, will not come back."
